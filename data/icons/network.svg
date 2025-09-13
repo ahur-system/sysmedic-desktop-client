@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="networkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498db;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2980b9;stop-opacity:1" />
+    </linearGradient>
+    <radialGradient id="signalGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#27ae60;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2ecc71;stop-opacity:0.3" />
+    </radialGradient>
+  </defs>
+
+  <!-- Network cable/connector -->
+  <rect x="1" y="6" width="6" height="4" rx="1" ry="1" fill="url(#networkGradient)" stroke="#1f4e79" stroke-width="0.5"/>
+
+  <!-- Connector pins -->
+  <rect x="2" y="7" width="0.3" height="2" fill="#f39c12"/>
+  <rect x="2.8" y="7" width="0.3" height="2" fill="#f39c12"/>
+  <rect x="3.6" y="7" width="0.3" height="2" fill="#f39c12"/>
+  <rect x="4.4" y="7" width="0.3" height="2" fill="#f39c12"/>
+  <rect x="5.2" y="7" width="0.3" height="2" fill="#f39c12"/>
+  <rect x="6" y="7" width="0.3" height="2" fill="#f39c12"/>
+
+  <!-- Cable body -->
+  <rect x="7" y="7" width="2" height="2" fill="#95a5a6"/>
+
+  <!-- Network hub/switch -->
+  <rect x="9" y="4" width="6" height="8" rx="0.5" ry="0.5" fill="#2c3e50" stroke="#1a252f" stroke-width="0.5"/>
+
+  <!-- Hub ports -->
+  <rect x="10" y="5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+  <rect x="11.5" y="5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+  <rect x="13" y="5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+
+  <rect x="10" y="6.5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+  <rect x="11.5" y="6.5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+  <rect x="13" y="6.5" width="1" height="0.6" rx="0.1" ry="0.1" fill="#34495e"/>
+
+  <!-- Status LEDs -->
+  <circle cx="10.5" cy="8.5" r="0.3" fill="#27ae60"/>
+  <circle cx="11.5" cy="8.5" r="0.3" fill="#f39c12"/>
+  <circle cx="12.5" cy="8.5" r="0.3" fill="#e74c3c"/>
+
+  <!-- Power LED -->
+  <circle cx="13.5" cy="10.5" r="0.4" fill="#27ae60"/>
+
+  <!-- Data transmission indicators (signal waves) -->
+  <path d="M 8 3 Q 9 1 10 3" stroke="#27ae60" stroke-width="0.5" fill="none" opacity="0.8"/>
+  <path d="M 7.5 2.5 Q 9 0.5 10.5 2.5" stroke="#27ae60" stroke-width="0.4" fill="none" opacity="0.6"/>
+  <path d="M 7 2 Q 9 0 11 2" stroke="#27ae60" stroke-width="0.3" fill="none" opacity="0.4"/>
+
+  <!-- Network activity indicator -->
+  <circle cx="8" cy="13" r="0.8" fill="url(#signalGradient)"/>
+  <circle cx="8" cy="13" r="0.4" fill="#27ae60"/>
+</svg>

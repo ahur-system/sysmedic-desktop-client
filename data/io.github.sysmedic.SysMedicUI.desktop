@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=SysMedic UI
+GenericName=System Monitor
+Comment=Monitor Linux servers with SysMedic
+Exec=sysmedic-ui %u
+Icon=io.github.sysmedic.SysMedicUI
+Terminal=false
+StartupNotify=true
+Categories=System;Monitor;Network;
+Keywords=system;monitor;server;cpu;memory;network;performance;sysmedic;
+StartupWMClass=sysmedic-ui
+MimeType=x-scheme-handler/sysmedic;

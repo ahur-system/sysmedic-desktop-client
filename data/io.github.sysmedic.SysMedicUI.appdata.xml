@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop">
+  <id>io.github.sysmedic.SysMedicUI</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>SysMedic UI</name>
+  <summary>Cross-platform Linux server monitoring GUI</summary>
+
+  <description>
+    <p>
+      SysMedic UI is a desktop application for monitoring multiple Linux servers running SysMedic daemon.
+      It provides real-time system metrics, user activity tracking, and alert management in an intuitive
+      graphical interface.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Real-time monitoring of CPU, memory, network, and load averages</li>
+      <li>User-centric resource tracking with persistent usage detection</li>
+      <li>Multi-server management from a single dashboard</li>
+      <li>Smart alerting with detailed user breakdowns</li>
+      <li>Secure connections with API key or basic authentication</li>
+      <li>Intuitive sidebar for easy server switching</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">io.github.sysmedic.SysMedicUI.desktop</launchable>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>Main dashboard showing server metrics and user activity</caption>
+      <image>https://raw.githubusercontent.com/ahur-system/sysmedic/main/screenshots/main-dashboard.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Server management sidebar</caption>
+      <image>https://raw.githubusercontent.com/ahur-system/sysmedic/main/screenshots/server-sidebar.png</image>
+    </screenshot>
+  </screenshots>
+
+  <url type="homepage">https://github.com/ahur-system/sysmedic</url>
+  <url type="bugtracker">https://github.com/ahur-system/sysmedic/issues</url>
+  <url type="help">https://github.com/ahur-system/sysmedic/wiki</url>
+
+  <developer_name>SysMedic Team</developer_name>
+
+  <categories>
+    <category>System</category>
+    <category>Monitor</category>
+    <category>Network</category>
+  </categories>
+
+  <keywords>
+    <keyword>system</keyword>
+    <keyword>monitor</keyword>
+    <keyword>server</keyword>
+    <keyword>cpu</keyword>
+    <keyword>memory</keyword>
+    <keyword>network</keyword>
+    <keyword>performance</keyword>
+    <keyword>sysmedic</keyword>
+    <keyword>linux</keyword>
+  </keywords>
+
+  <provides>
+    <binary>sysmedic-ui</binary>
+  </provides>
+
+  <requires>
+    <display_length compare="ge">768</display_length>
+  </requires>
+
+  <recommends>
+    <control>keyboard</control>
+    <control>pointing</control>
+  </recommends>
+
+  <content_rating type="oars-1.1" />
+
+  <releases>
+    <release version="1.0.0" date="2024-01-15">
+      <description>
+        <p>Initial release of SysMedic UI</p>
+        <ul>
+          <li>Multi-server monitoring dashboard</li>
+          <li>Real-time system metrics display</li>
+          <li>User activity tracking and analysis</li>
+          <li>Server management with add/edit/remove functionality</li>
+          <li>Connection testing and status monitoring</li>
+          <li>Responsive design with GTK3</li>
+        </ul>
+      </description>
+    </release>
+  </releases>
+</component>

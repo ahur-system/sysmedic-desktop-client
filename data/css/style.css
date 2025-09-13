@@ -1,0 +1,867 @@
+/* SysMedic UI Styles - Native GTK Theming */
+
+/* Use GTK's native theming instead of hardcoded colors */
+
+/* Application-wide settings */
+window {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+}
+
+/* Header bar styling */
+headerbar {
+    background: @theme_bg_color;
+    color: @theme_fg_color;
+    border-bottom: 1px solid @borders;
+}
+
+headerbar button {
+    color: @theme_fg_color;
+}
+
+/* Sidebar styling */
+.sidebar {
+    background-color: @theme_base_color;
+    border-right: 1px solid @borders;
+    min-width: 280px;
+}
+
+.sidebar list {
+    background-color: transparent;
+}
+
+.sidebar listboxrow {
+    padding: 12px;
+    border-bottom: 1px solid @borders;
+}
+
+.sidebar listboxrow:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+.sidebar listboxrow:hover {
+    background-color: alpha(@theme_fg_color, 0.1);
+}
+
+/* Server status indicators using semantic colors */
+.server-online {
+    color: @success_color;
+    font-weight: 500;
+}
+
+.server-offline {
+    color: @error_color;
+    font-weight: 500;
+}
+
+.server-error {
+    color: @error_color;
+    font-weight: 500;
+}
+
+.server-connecting {
+    color: @theme_fg_color;
+    opacity: 0.7;
+    font-weight: 500;
+}
+
+/* Metric cards */
+.metric-card {
+    background-color: @theme_base_color;
+    border: 1px solid @borders;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 0;
+    min-width: 160px;
+    max-width: 320px;
+    min-height: 120px;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px alpha(@theme_fg_color, 0.05);
+}
+
+.metric-card:hover {
+    box-shadow: 0 4px 12px alpha(@theme_fg_color, 0.12);
+    border-color: alpha(@theme_selected_bg_color, 0.4);
+    transform: translateY(-1px);
+}
+
+.metric-card label {
+    color: @theme_fg_color;
+}
+
+.metric-title {
+    font-weight: 600;
+    color: @theme_fg_color;
+}
+
+.metric-value {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: @theme_fg_color;
+}
+
+.metric-unit {
+    font-size: 0.9em;
+    color: @insensitive_fg_color;
+    font-weight: normal;
+}
+
+/* Status-based metric colors */
+.metric-normal .metric-value {
+    color: @success_color;
+}
+
+.metric-warning .metric-value {
+    color: @warning_color;
+}
+
+.metric-critical .metric-value {
+    color: @error_color;
+}
+
+/* Progress bars */
+progressbar {
+    background-color: @theme_base_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+}
+
+progressbar progress {
+    background-color: @theme_selected_bg_color;
+    border-radius: 3px;
+}
+
+progressbar.warning progress {
+    background-color: @warning_color;
+}
+
+progressbar.critical progress {
+    background-color: @error_color;
+}
+
+/* Tables and lists */
+treeview {
+    background-color: @theme_base_color;
+    color: @theme_fg_color;
+}
+
+treeview:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+/* Buttons */
+button {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 8px 16px;
+}
+
+button:hover {
+    background-color: alpha(@theme_fg_color, 0.1);
+}
+
+button.suggested-action {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+    border-color: @theme_selected_bg_color;
+}
+
+button.destructive-action {
+    background-color: @error_color;
+    color: white;
+    border-color: @error_color;
+}
+
+/* Entry fields */
+entry {
+    background-color: @theme_base_color;
+    color: @theme_fg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+entry:focus {
+    border-color: @theme_selected_bg_color;
+    box-shadow: 0 0 0 1px @theme_selected_bg_color;
+}
+
+/* Dialogs */
+dialog {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+}
+
+/* Welcome screen */
+.welcome-screen {
+    color: @insensitive_fg_color;
+}
+
+.welcome-screen .title {
+    color: @theme_fg_color;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+/* Grid layout spacing */
+grid {
+    margin: 8px;
+}
+
+/* Separator styling */
+separator {
+    background-color: @borders;
+    min-height: 1px;
+    min-width: 1px;
+}
+
+/* Stack transitions - optimized for smooth switching */
+stack {
+    transition-duration: 150ms;
+    transition-timing-function: ease-out;
+}
+
+/* Prevent animation conflicts during rapid switching */
+stack.transitioning {
+    transition-duration: 0ms;
+}
+
+/* Smooth server selection transitions */
+.server-list-item {
+    transition:
+        background-color 0.15s ease,
+        border-color 0.15s ease;
+}
+
+.server-list-item:hover {
+    transition-duration: 0.1s;
+}
+
+/* Content area transitions */
+.main-panel {
+    transition: opacity 0.15s ease;
+}
+
+.main-panel.switching {
+    opacity: 0.8;
+    transition-duration: 0.1s;
+}
+
+/* Spinner */
+spinner {
+    color: @theme_selected_bg_color;
+}
+
+/* Scrolled windows */
+scrolledwindow {
+    background-color: @theme_base_color;
+}
+
+/* Paned widgets */
+paned separator {
+    background-color: @borders;
+    min-width: 1px;
+    min-height: 1px;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: @theme_base_color;
+    color: @theme_fg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 6px 8px;
+    box-shadow: 0 2px 8px alpha(@theme_fg_color, 0.2);
+    opacity: 0.95;
+}
+
+tooltip label {
+    color: @theme_fg_color;
+    background-color: transparent;
+}
+
+/* Ensure tooltips work in dark mode */
+@media (prefers-color-scheme: dark) {
+    tooltip {
+        background-color: #2d2d2d;
+        color: #ffffff;
+        border-color: #555555;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    tooltip label {
+        color: #ffffff;
+    }
+}
+
+/* Focus styling */
+*:focus {
+    outline: 2px solid @theme_selected_bg_color;
+    outline-offset: -2px;
+}
+
+/* Selection styling */
+*:selected {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+/* Insensitive/disabled widgets */
+*:disabled {
+    color: @insensitive_fg_color;
+    opacity: 0.5;
+}
+
+/* User activity styling */
+.user-card {
+    background-color: @theme_base_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 12px;
+    margin: 2px;
+}
+
+.user-card:hover {
+    background-color: alpha(@theme_fg_color, 0.05);
+}
+
+.user-name {
+    font-weight: 600;
+    color: @theme_fg_color;
+}
+
+.user-details {
+    color: @insensitive_fg_color;
+    font-size: 0.9em;
+}
+
+/* Debug console styling */
+.debug-expander {
+    margin: 4px 0;
+}
+
+.debug-expander > label {
+    font-size: 0.9em;
+    font-weight: 600;
+    color: @theme_fg_color;
+}
+
+.debug-scroll {
+    border: 1px solid @borders;
+    border-radius: 4px;
+    background-color: @theme_base_color;
+    min-height: 100px;
+}
+
+.debug-console {
+    background-color: @theme_base_color;
+    color: @theme_fg_color;
+    font-family: "Monospace", "Courier New", monospace;
+    font-size: 9px;
+    padding: 4px;
+}
+
+.debug-console text {
+    background-color: @theme_base_color;
+}
+
+.debug-console textview {
+    background-color: @theme_base_color;
+}
+
+/* Debug console window styling */
+.debug-window {
+    background-color: @theme_base_color;
+}
+
+.debug-window headerbar {
+    background-color: @theme_bg_color;
+}
+
+.debug-window .debug-console {
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    font-family: "Monospace", "Courier New", monospace;
+    font-size: 10px;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.debug-window .debug-scroll {
+    border: 1px solid @borders;
+    border-radius: 4px;
+    background-color: #1e1e1e;
+}
+
+/* Process list styling */
+.process-item {
+    color: @insensitive_fg_color;
+    font-size: 0.85em;
+    padding: 2px 0;
+}
+
+/* Error states */
+.error-state {
+    color: @error_color;
+}
+
+.error-state image {
+    opacity: 0.7;
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.7;
+}
+
+/* Main panel styling */
+.main-panel {
+    background-color: @theme_base_color;
+}
+
+/* Metrics flowbox for responsive layout */
+.metrics-flowbox {
+    padding: 0;
+    background-color: transparent;
+}
+
+.metrics-flowbox flowboxchild {
+    padding: 2px;
+    margin: 0;
+    border-radius: 8px;
+}
+
+/* Responsive metric cards */
+
+/* Server info box */
+.server-info {
+    background-color: @theme_base_color;
+    border: 1px solid @borders;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.server-info .title {
+    color: @theme_fg_color;
+    font-weight: 600;
+}
+
+.server-info .subtitle {
+    color: @insensitive_fg_color;
+    font-size: 0.9em;
+}
+
+/* Alert styling using semantic colors */
+.alert-low {
+    color: @success_color;
+}
+
+.alert-medium {
+    color: @warning_color;
+}
+
+.alert-high {
+    color: @error_color;
+}
+
+/* Connection status footer */
+/* Connection status styles removed - now using header bar only */
+
+/* Green color for connected network icon */
+.status-icon.online {
+    color: @success_color;
+}
+
+/* Disconnect screen styling */
+.disconnect-screen {
+    background-color: @theme_bg_color;
+    color: @theme_fg_color;
+    padding: 48px;
+}
+
+.disconnect-icon {
+    color: @error_color;
+    margin-bottom: 16px;
+}
+
+.disconnect-title {
+    color: @theme_fg_color;
+    margin-bottom: 8px;
+}
+
+.disconnect-server {
+    color: @insensitive_fg_color;
+    margin-bottom: 16px;
+}
+
+.disconnect-status {
+    color: @theme_fg_color;
+    margin-bottom: 24px;
+}
+
+.reconnect-attempts {
+    color: @insensitive_fg_color;
+    font-size: 0.9em;
+    margin-bottom: 8px;
+}
+
+.retry-progress {
+    margin-bottom: 16px;
+}
+
+.disconnect-tips {
+    color: @insensitive_fg_color;
+    margin-top: 24px;
+}
+
+/* Enhanced sidebar disconnect indicators */
+.disconnect-indicator {
+    color: @error_color;
+    margin-bottom: 2px;
+}
+
+.disconnect-status {
+    color: @insensitive_fg_color;
+    font-size: 0.8em;
+}
+
+.server-list-item {
+    transition: background-color 0.2s ease;
+}
+
+.server-list-item:hover .disconnect-indicator {
+    opacity: 0.8;
+}
+
+/* Connection state animations - optimized for performance */
+@keyframes connecting-pulse {
+    0% {
+        opacity: 0.6;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0.6;
+    }
+}
+
+/* Smooth fade transitions for content switching */
+@keyframes content-fade-in {
+    from {
+        opacity: 0;
+        transform: translateY(4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes content-fade-out {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+}
+
+/* Apply smooth animations to dynamic content */
+.animate-in {
+    animation: content-fade-in 0.15s ease-out;
+}
+
+.animate-out {
+    animation: content-fade-out 0.1s ease-in;
+}
+
+.server-connecting .disconnect-indicator {
+    animation: connecting-pulse 1.5s ease-in-out infinite;
+    color: @warning_color;
+}
+
+.server-error .disconnect-indicator {
+    color: @error_color;
+}
+
+.server-offline .disconnect-indicator {
+    color: @insensitive_fg_color;
+}
+
+/* Error state for disconnect screen */
+.disconnect-screen .error-state {
+    color: @error_color;
+    animation: none;
+}
+
+/* Button styling in disconnect screen */
+.disconnect-screen button {
+    margin: 4px;
+    min-width: 120px;
+    transition: all 0.15s ease;
+}
+
+.disconnect-screen button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px alpha(@theme_fg_color, 0.15);
+}
+
+.disconnect-screen button:active {
+    transform: translateY(0);
+    transition-duration: 0.05s;
+}
+
+.disconnect-screen button.suggested-action {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+.disconnect-screen togglebutton:checked {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+/* Progress bar in disconnect screen */
+.disconnect-screen .retry-progress progressbar {
+    border-radius: 4px;
+    min-height: 8px;
+}
+
+.disconnect-screen .retry-progress progressbar progress {
+    background-color: @warning_color;
+    border-radius: 3px;
+}
+
+/* Spinner in disconnect screen */
+.disconnect-screen spinner {
+    color: @theme_selected_bg_color;
+    margin-right: 8px;
+}
+
+/* About dialog styling */
+.info-section {
+    border: 1px solid @borders;
+    border-radius: 6px;
+    margin: 4px 0;
+}
+
+.donations-section {
+    border: 1px solid @borders;
+    border-radius: 6px;
+    margin: 4px 0;
+    background-color: @theme_base_color;
+}
+
+.crypto-button {
+    background-color: @theme_bg_color;
+    border: 1px solid @borders;
+    border-radius: 4px;
+    padding: 4px;
+    margin: 2px 0;
+}
+
+.crypto-button:hover {
+    background-color: alpha(@theme_fg_color, 0.1);
+}
+
+.crypto-button:active {
+    background-color: alpha(@theme_fg_color, 0.2);
+}
+
+.crypto-symbol {
+    font-weight: bold;
+    font-size: 1.2em;
+    min-width: 24px;
+    text-align: center;
+}
+
+/* Responsive breakpoints for metric cards */
+@media (max-width: 1200px) {
+    .metric-card {
+        min-width: 150px;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 900px) {
+    .metrics-flowbox {
+        padding: 8px;
+    }
+
+    .metric-card {
+        min-width: 140px;
+        max-width: 220px;
+        padding: 14px;
+    }
+}
+
+@media (max-width: 700px) {
+    .metric-card {
+        min-width: 130px;
+        max-width: 200px;
+        padding: 12px;
+        min-height: 110px;
+    }
+}
+
+@media (max-width: 500px) {
+    .metric-card {
+        min-width: 120px;
+        max-width: 180px;
+        padding: 10px;
+        min-height: 100px;
+    }
+
+    .metric-card .title {
+        font-size: 0.9em;
+    }
+
+    .metrics-flowbox flowboxchild {
+        padding: 1px;
+    }
+}
+
+@media (max-width: 400px) {
+    .metric-card {
+        min-width: 100px;
+        max-width: 150px;
+        padding: 8px;
+        min-height: 90px;
+    }
+
+    .metric-card .title {
+        font-size: 0.85em;
+    }
+
+    .metric-card label {
+        font-size: 0.9em;
+    }
+}
+/* Compact server info styling */
+.compact-server-info {
+    background-color: @theme_bg_color;
+    border-bottom: 1px solid @borders;
+    padding: 8px;
+}
+
+.compact-server-name {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Sidebar toggle button styling */
+button[name="sidebar-toggle"] {
+    margin-start: 4px;
+    margin-end: 8px;
+}
+
+button[name="sidebar-toggle"]:hover {
+    background-color: alpha(@theme_fg_color, 0.1);
+}
+
+/* Performance optimizations for rapid switching */
+.rapid-switching stack {
+    transition-duration: 0ms !important;
+}
+
+.rapid-switching .metric-card {
+    transition-duration: 0ms !important;
+}
+
+.rapid-switching .server-list-item {
+    transition-duration: 0ms !important;
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    stack {
+        transition-duration: 0ms;
+    }
+}
+
+/* Preferences dialog styling - Elementary OS style */
+.preferences-dialog {
+    background-color: @theme_bg_color;
+}
+
+/* Top tab styling for preferences */
+.preferences-tabs {
+    background-color: @theme_bg_color;
+    border-bottom: 1px solid @borders;
+    padding: 6px 12px;
+}
+
+.preferences-tabs button {
+    padding: 8px 16px;
+    margin: 0 2px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background-color: transparent;
+    color: @theme_fg_color;
+    font-weight: 500;
+    transition: all 0.15s ease;
+}
+
+.preferences-tabs button:hover {
+    background-color: alpha(@theme_fg_color, 0.05);
+    border-color: alpha(@theme_fg_color, 0.1);
+}
+
+.preferences-tabs button:checked {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+    border-color: @theme_selected_bg_color;
+}
+
+.preferences-tabs button:checked:hover {
+    background-color: @theme_selected_bg_color;
+    color: @theme_selected_fg_color;
+}
+
+.preferences-section-title {
+    font-weight: 600;
+    font-size: 1.1em;
+    color: @theme_fg_color;
+    margin-bottom: 6px;
+}
+
+.preferences-dialog grid {
+    background-color: @theme_bg_color;
+}
+
+.preferences-dialog switch {
+    margin: 0;
+}
+
+.preferences-dialog spinbutton {
+    min-width: 80px;
+}
+
+.preferences-dialog entry {
+    min-width: 200px;
+}
+
+/* Dim label styling for preferences descriptions */
+.dim-label {
+    color: @insensitive_fg_color;
+    font-size: 0.9em;
+}
+
+/* System theme compliance */
+@define-color success_color #26a269;
+@define-color warning_color #f6d32d;
+@define-color error_color #e01b24;

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/io/github/sysmedic/SysMedicUI">
+    <file compressed="true">ui/main_window.ui</file>
+    <file compressed="true">ui/server_sidebar.ui</file>
+    <file compressed="true">ui/metrics_panel.ui</file>
+    <file compressed="true">ui/user_panel.ui</file>
+    <file compressed="true">ui/add_server_dialog.ui</file>
+    <file compressed="true">css/style.css</file>
+    <file>icons/server-online.svg</file>
+    <file>icons/server-offline.svg</file>
+    <file>icons/cpu.svg</file>
+    <file>icons/memory.svg</file>
+    <file>icons/network.svg</file>
+    <file>icons/warning.svg</file>
+    <file>icons/alert.svg</file>
+  </gresource>
+</gresources>

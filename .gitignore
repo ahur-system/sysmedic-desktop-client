@@ -1,0 +1,274 @@
+# SysMedic UI - Git Ignore File
+
+# Instructions and rules directory (copied from another project)
+.instructions/
+
+# Build directories
+build/
+_build/
+builddir/
+.builddir/
+
+# Meson build files
+meson-logs/
+meson-private/
+compile_commands.json
+
+# Make build artifacts
+*.o
+*.so
+*.a
+*.la
+*.lo
+.deps/
+.libs/
+autom4te.cache/
+config.log
+config.status
+config.cache
+configure
+Makefile.in
+aclocal.m4
+
+# Vala generated files
+*.c
+*.h
+*.vapi
+*.deps
+*.stamp
+
+# GTK/GLib generated files
+*.gschema.valid
+*.gschema.compiled
+gschemas.compiled
+
+# Desktop file processing
+*.desktop.in
+
+# Binary executables
+sysmedic-ui
+/sysmedic-ui
+
+# Development and debug files
+core
+core.*
+vgcore.*
+*.debug
+*.dSYM/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.#*
+\#*#
+*.orig
+*.rej
+.project
+.cproject
+.settings/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*~
+.*.swp
+.*.swo
+
+# Log files
+*.log
+logs/
+*.out
+
+# Package build artifacts
+dist/
+packages/
+*.deb
+*.rpm
+*.pkg.tar.xz
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.zip
+
+# Debian package build
+debian/files
+debian/tmp/
+debian/.debhelper/
+debian/debhelper-build-stamp
+debian/sysmedic-ui/
+debian/sysmedic-ui.debhelper.log
+debian/sysmedic-ui.postrm.debhelper
+debian/sysmedic-ui.postinst.debhelper
+debian/sysmedic-ui.prerm.debhelper
+debian/sysmedic-ui.substvars
+
+# RPM package build
+rpmbuild/
+*.spec.backup
+RPMS/
+SRPMS/
+BUILD/
+BUILDROOT/
+SOURCES/
+SPECS/
+
+# Test results and coverage
+test-results/
+coverage/
+*.gcda
+*.gcno
+*.gcov
+lcov.info
+htmlcov/
+
+# Profiling data
+gmon.out
+*.prof
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+
+# Valgrind output
+valgrind-out.*
+*.valgrind
+
+# GDB files
+.gdb_history
+peda-session-*
+
+# Configuration files (may contain sensitive data)
+config/local.conf
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Runtime data
+*.pid
+*.seed
+*.lock
+
+# Application data directories (development)
+data/local/
+cache/
+tmp/
+
+# Documentation build artifacts
+docs/_build/
+docs/build/
+*.pdf
+*.ps
+*.dvi
+
+# Translation files
+*.pot
+*.mo
+po/*.mo
+locale/
+
+# Autotools (if used)
+install-sh
+missing
+mkinstalldirs
+ltmain.sh
+config.guess
+config.sub
+depcomp
+
+# CMake (if used as alternative)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+_deps/
+
+# Flatpak
+.flatpak-builder/
+repo/
+build-dir/
+
+# Snap
+snap/.snapcraft/
+parts/
+stage/
+prime/
+*.snap
+
+# AppImage
+*.AppImage
+*.AppDir/
+
+# Development database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Node.js (if used for tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Python (if used for tooling)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Ruby (if used for tooling)
+.bundle/
+vendor/bundle/
+.rbenv-version
+.ruby-version
+Gemfile.lock
+
+# Custom application logs and data
+sysmedic-ui.log
+debug.log
+error.log
+access.log
+
+# Performance and profiling
+perf.data*
+*.perf
+
+# Security scanner results
+.bandit
+.safety
+security-report.*
+
+# Local development overrides
+local.mk
+local.conf
+dev.conf
+.local/
